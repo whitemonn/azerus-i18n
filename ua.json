@@ -17,7 +17,19 @@
   "item.ammo.desc": "§7Використовується луками\n§8та арбалетами",
 
   "item.material.title": "§7📦 Матеріал",
-  "item.material.desc": "§7Ремісничий компонент\n§8для крафту"
+  "item.material.desc": "§7Ремісничий компонент\n§8для крафту",
+
+  "item.quality": "{color}★ {name}",
+  "quality.common": "Звичайний",
+  "quality.rare": "Рідкісний",
+  "quality.epic": "Епічний",
+
+  "item.effects.title": "§6🧬 Ефекти:",
+  "item.effect.poison": "§a☠ Отруєння: §f{value}%",
+  "item.effect.fire": "§c🔥 Підпал: §f{value}%",
+  "item.effect.slow": "§b❄ Сповільнення: §f{value}%",
+
+  "flavor.fire_sword": "Клинок, що палає гнівом стародавніх.",
 
   "cmd.item.give.usage": "§cВикористання: /item give <id> [amount]",
   "cmd.item.give.success": "§aВидано: §f{name} §7x{amount}",
@@ -29,4 +41,5 @@
   "error.not_number": "§cКількість має бути числом",
   "error.item_not_found": "§cПредмет з id §f{id} §cне знайдено"
 }
+
 
