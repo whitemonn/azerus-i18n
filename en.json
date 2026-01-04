@@ -1,0 +1,31 @@
+{
+  "ui.separator": "§8────────────",
+
+  "item.weapon": "§c⚔ Weapon",
+  "item.weapon.damage_type": "§7Damage type: §f{type}",
+  "item.weapon.damage": "§cDamage: §f{min}-{max}",
+  "item.weapon.crit": "§e✦ Crit: §f{value}%",
+  "item.weapon.vampirism": "§d❤ Vampirism: §f{value}%",
+
+  "item.armor": "§b🛡 Armor",
+  "item.armor.value": "§bArmor: §f+{value}",
+  "item.armor.magic": "§5Magic armor: §f+{value}",
+
+  "item.currency": "§6💰 Currency",
+  "item.currency.desc": "§7Used for trading",
+
+  "item.ammo": "§f➶ Ammo",
+  "item.ammo.desc": "§7For bows and crossbows",
+
+  "item.material": "§7Crafting material",
+
+  "cmd.item.give.usage": "§cUsage: /item give <id> [amount]",
+  "cmd.item.give.success": "§aGiven: §f{name} §7x{amount}",
+  "cmd.item.list": "§6Available items:",
+  "cmd.item.help.give": "§6/item give <id> [amount]",
+  "cmd.item.help.list": "§6/item list",
+
+  "error.only_player": "§cOnly players can use this command",
+  "error.not_number": "§cAmount must be a number",
+  "error.item_not_found": "§cItem with id §f{id} §cnot found"
+}

@@ -1,0 +1,31 @@
+{
+  "ui.separator": "§8────────────",
+
+  "item.weapon": "§c⚔ Зброя",
+  "item.weapon.damage_type": "§7Тип шкоди: §f{type}",
+  "item.weapon.damage": "§cУрон: §f{min}-{max}",
+  "item.weapon.crit": "§e✦ Крит: §f{value}%",
+  "item.weapon.vampirism": "§d❤ Вампіризм: §f{value}%",
+
+  "item.armor": "§b🛡 Броня",
+  "item.armor.value": "§bБроня: §f+{value}",
+  "item.armor.magic": "§5Маг. броня: §f+{value}",
+
+  "item.currency": "§6💰 Валюта",
+  "item.currency.desc": "§7Використовується для торгівлі",
+
+  "item.ammo": "§f➶ Боєприпаси",
+  "item.ammo.desc": "§7Для луків та арбалетів",
+
+  "item.material": "§7Ремісничий матеріал",
+
+  "cmd.item.give.usage": "§cВикористання: /item give <id> [amount]",
+  "cmd.item.give.success": "§aВидано: §f{name} §7x{amount}",
+  "cmd.item.list": "§6Доступні предмети:",
+  "cmd.item.help.give": "§6/item give <id> [amount]",
+  "cmd.item.help.list": "§6/item list",
+
+  "error.only_player": "§cКоманда доступна лише гравцю",
+  "error.not_number": "§cКількість має бути числом",
+  "error.item_not_found": "§cПредмет з id §f{id} §cне знайдено"
+}
